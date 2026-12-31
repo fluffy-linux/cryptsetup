@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 
 CIPHER_XTS_PLAIN="aes-xts-plain64"
 CIPHER_CBC_ESSIV="aes-cbc-essiv:sha256"

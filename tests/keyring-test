@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 
 DEV_ZERO="dmtst-zero"
 DEV_CRYPT="dmtst-crypt"

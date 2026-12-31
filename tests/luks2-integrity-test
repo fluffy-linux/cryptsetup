@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 #
 # Test cryptsetup/authenticated encryption compatibility.
 #

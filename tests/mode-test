@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 #
 # Test mode compatibility, check input + kernel and cryptsetup cipher status
 #

@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 
 # Try to get LUKS info and master key from active mapping and prepare parameters for cryptsetup.
 # WARNING: this script is no longer compatible with current cryptsetup & dm-crypt

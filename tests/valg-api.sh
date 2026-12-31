@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 SUP="--suppressions=./cryptsetup-valg-supps"
 CHILD="--trace-children=no --child-silent-after-fork=yes"
 MALLOC="--malloc-fill=aa"

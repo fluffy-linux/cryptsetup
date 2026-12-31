@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 
 WIPE_UNIT=./unit-wipe
 FILE=./wipe_localfile

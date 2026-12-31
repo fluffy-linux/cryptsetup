@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 
 # set _FORCE_LOCAL environment variable to run blockwise unit tests even on local
 # nfs. Some tests will fail because nfs is eager to write for example 4095 bytes

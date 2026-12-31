@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 # generates manpages from AsciiDoc files when building dist tarball
 # run asciidoctor in parallel on `nproc` cores

@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 
 #turn on debug mode by following env. variable _DEBUG=1
 

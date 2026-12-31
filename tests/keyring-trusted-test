@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 
 # Encrypted and trusted keyring test; trusted keys can be emulated by TPM2.
 # DO NOT use this in combination with a real TPM data, it can destroy them.

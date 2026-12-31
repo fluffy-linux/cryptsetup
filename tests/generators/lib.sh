@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 
 # all in 512 bytes blocks (including binary hdr (4KiB))
 LUKS2_HDR_SIZE=32		#  16 KiB
